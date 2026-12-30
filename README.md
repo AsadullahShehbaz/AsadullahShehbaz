@@ -6,9 +6,7 @@
 
 I build LLM apps, RAG pipelines and AI agents, take them to deployment, and teach others how.
 
-[![Subscribers](https://img.shields.io/youtube/channel/subscribers/YOUR_CHANNEL_ID?style=for-the-badge&logo=youtube&label=Subscribers&color=FF0000)](https://www.youtube.com/@aiasadullah)
-[![Channel Views](https://img.shields.io/youtube/channel/views/YOUR_CHANNEL_ID?style=for-the-badge&logo=youtube&label=Channel%20Views&color=FF0000)](https://www.youtube.com/@aiasadullah)
-
+[![YouTube](https://img.shields.io/badge/YouTube-Asadullah_AI-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@aiasadullah)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/asadullahai)
 [![X](https://img.shields.io/badge/X-@asadullahgenai-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/asadullahgenai)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6366F1?style=for-the-badge&logo=railway&logoColor=white)](https://asadullahshehbaz.up.railway.app/)
@@ -35,13 +33,13 @@ I build LLM apps, RAG pipelines and AI agents, take them to deployment, and teac
 | [**GCU Papers AI**](https://gculpapersai.vercel.app/) | RAG agent that helps with academic papers | LangGraph, FastAPI, Qdrant |
 | [**KidneyGuard**](https://github.com/AsadullahShehbaz/KidneyGuard-Medical-Image-Classifier) | Kidney scan classification with an MLOps workflow | Deep Learning, MLOps |
 
-## Teaching at scale
+## Teaching
 
-| Course | Live views | Code |
-|---|---|---|
-| [FastAPI Full Course, Part 1](https://youtu.be/CG4WyImo72s) | ![Views](https://img.shields.io/youtube/views/CG4WyImo72s?style=flat-square&label=views) | [Repo](https://github.com/AsadullahShehbaz/FastAPI-and-Backend-Development-Course) |
-| [Agentic AI Full Course, 12 hours](https://youtu.be/pKgWFAaS28U) | ![Views](https://img.shields.io/youtube/views/pKgWFAaS28U?style=flat-square&label=views) | [Repo](https://github.com/AsadullahShehbaz/advance-AI-Engineering-Course) |
-| [LLMOps Full Course, 12 hours](https://youtu.be/iMKPY0_y8_Y) | ![Views](https://img.shields.io/youtube/views/iMKPY0_y8_Y?style=flat-square&label=views) | [Repo](https://github.com/AsadullahShehbaz/advance-AI-Engineering-Course) |
+| Course | Code |
+|---|---|
+| [FastAPI Full Course, Part 1](https://youtu.be/CG4WyImo72s) | [Repo](https://github.com/AsadullahShehbaz/FastAPI-and-Backend-Development-Course) |
+| [Agentic AI Full Course, 12 hours](https://youtu.be/pKgWFAaS28U) | [Repo](https://github.com/AsadullahShehbaz/advance-AI-Engineering-Course) |
+| [LLMOps Full Course, 12 hours](https://youtu.be/iMKPY0_y8_Y) | [Repo](https://github.com/AsadullahShehbaz/advance-AI-Engineering-Course) |
 
 Also: [MLOps Bootcamp](https://github.com/AsadullahShehbaz/MLOPS-Bootcamp), Docker, React and AI Automation. English content lives on [Codexa](https://www.youtube.com/@asdiclab).
 
