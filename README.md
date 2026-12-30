@@ -2,74 +2,70 @@
 
 # Asadullah Shehbaz
 
-**Full Stack AI Engineer** · AI Educator at [Asadullah AI](https://www.youtube.com/@aiasadullah)
+### Full Stack AI Engineer · Creator of [Asadullah AI](https://www.youtube.com/@aiasadullah)
 
-Building production-ready LLM apps, RAG pipelines and AI agents, then teaching how they work.
+I build LLM apps, RAG pipelines and AI agents, take them to deployment, and teach others how.
 
-[![YouTube](https://img.shields.io/badge/YouTube-Asadullah_AI-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@aiasadullah)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asadullah-shehbaz-a7513a410)
+[![Subscribers](https://img.shields.io/youtube/channel/subscribers/YOUR_CHANNEL_ID?style=for-the-badge&logo=youtube&label=Subscribers&color=FF0000)](https://www.youtube.com/@aiasadullah)
+[![Channel Views](https://img.shields.io/youtube/channel/views/YOUR_CHANNEL_ID?style=for-the-badge&logo=youtube&label=Channel%20Views&color=FF0000)](https://www.youtube.com/@aiasadullah)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/asadullahai)
 [![X](https://img.shields.io/badge/X-@asadullahgenai-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/asadullahgenai)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6366F1?style=for-the-badge&logo=railway&logoColor=white)](https://asadullahshehbaz.up.railway.app/)
+[![Courses](https://img.shields.io/badge/Courses-Learn-111111?style=for-the-badge)](https://asadullah-ai.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:asadullahcreative@gmail.com)
 
 </div>
 
 ---
 
-## About
+## What I bring
 
-I'm a Full Stack AI Engineer. I build end-to-end AI products: the model and agent layer (LLMs, RAG, LangGraph), the backend (FastAPI, Postgres, vector DBs) and the deployment side (Docker, MLflow, DVC).
+- **Agents and RAG:** LangGraph workflows with memory, tool calling, human-in-the-loop and guardrails
+- **Backend:** async FastAPI, authentication, PostgreSQL, Redis, Celery and testing
+- **Production:** LLM security, evaluation, caching, cost control, monitoring, Docker and AWS
+- **Communication:** long-form courses that explain *why* each design choice is made
 
-BS Computer Science graduate (GC University Lahore, 2026) and **former Kaggle Datasets Grandmaster** (peak global rank #26).
+## Flagship work
 
-## Asadullah AI on YouTube
-
-I teach AI engineering in Urdu and English, with a focus on *why* things work, not just copy-paste code.
-
-- **Topics:** Agentic AI, fine-tuning LLMs and NLP, computer vision, MLOps, full-stack AI projects (FastAPI, PyTorch, React)
-- **Courses:** FastAPI (beginner to production), Docker, [MLOps Bootcamp](https://github.com/AsadullahShehbaz/MLOPS-Bootcamp) (Git, MLflow, DVC, DagsHub, Docker)
-- **Community:** 1K+ subscribers
-
-[Watch the channel →](https://www.youtube.com/@aiasadullah)
-
-## Featured Projects
-
-| Project | What it does | Stack |
+| Project | Engineering highlights | Stack |
 |---|---|---|
-| [**GCU Papers AI**](https://gculpapersai.vercel.app/) | AI Paper Assistant (RAG agent + Qdrant) | LangGraph,FastAPI, Vercel |
-| [**Health Intelligence Companion**](https://github.com/AsadullahShehbaz/Health-Intelligence-Companion) | Urdu/English AI health assistant on a fine-tuned BioMistral-7B | LangGraph, FastAPI,Unsloth,Biomistral Qdrant, Neon |
-| [**KidneyGuard**](https://github.com/AsadullahShehbaz/KidneyGuard-Medical-Image-Classifier) | Medical image classifier for kidney scans | Deep learning,MLOps |
+| [**Production AI API**](https://github.com/AsadullahShehbaz/advance-AI-Engineering-Course) | Prompt injection defense, Redis caching and rate limiting, tests, monitoring, AWS deployment | FastAPI, LangGraph, ChromaDB, Docker |
+| [**Health Intelligence Companion**](https://github.com/AsadullahShehbaz/Health-Intelligence-Companion) | Urdu/English health assistant on a fine-tuned BioMistral-7B | LangGraph, Unsloth, Qdrant, Neon |
+| [**GCU Papers AI**](https://gculpapersai.vercel.app/) | RAG agent that helps with academic papers | LangGraph, FastAPI, Qdrant |
+| [**KidneyGuard**](https://github.com/AsadullahShehbaz/KidneyGuard-Medical-Image-Classifier) | Kidney scan classification with an MLOps workflow | Deep Learning, MLOps |
 
-## Tech Stack
+## Teaching at scale
 
-| | |
+| Course | Live views | Code |
+|---|---|---|
+| [FastAPI Full Course, Part 1](https://youtu.be/CG4WyImo72s) | ![Views](https://img.shields.io/youtube/views/CG4WyImo72s?style=flat-square&label=views) | [Repo](https://github.com/AsadullahShehbaz/FastAPI-and-Backend-Development-Course) |
+| [Agentic AI Full Course, 12 hours](https://youtu.be/pKgWFAaS28U) | ![Views](https://img.shields.io/youtube/views/pKgWFAaS28U?style=flat-square&label=views) | [Repo](https://github.com/AsadullahShehbaz/advance-AI-Engineering-Course) |
+| [LLMOps Full Course, 12 hours](https://youtu.be/iMKPY0_y8_Y) | ![Views](https://img.shields.io/youtube/views/iMKPY0_y8_Y?style=flat-square&label=views) | [Repo](https://github.com/AsadullahShehbaz/advance-AI-Engineering-Course) |
+
+Also: [MLOps Bootcamp](https://github.com/AsadullahShehbaz/MLOPS-Bootcamp), Docker, React and AI Automation. English content lives on [Codexa](https://www.youtube.com/@asdiclab).
+
+## Tech stack
+
+| Area | Tools |
 |---|---|
-| **GenAI & Agents** | LangChain, LangGraph, RAG, LLM fine-tuning, OpenAI, Hugging Face, MCP, n8n |
-| **Backend & Frontend** | Python, FastAPI, SQLModel/SQLAlchemy, PostgreSQL, React |
-| **Vector Search** | Qdrant |
-| **ML & Deep Learning** | PyTorch, TensorFlow, scikit-learn |
-| **MLOps & Deployment** | Docker, MLflow, DVC, Git, Streamlit,AWS,Grafana,Airflow |
+| **GenAI & Agents** | LangChain, LangGraph, LangSmith, RAG, fine-tuning, OpenAI, Hugging Face, MCP, n8n |
+| **Backend & Frontend** | Python, FastAPI, SQLModel, SQLAlchemy, PostgreSQL, Redis, React |
+| **Vector Search** | Qdrant, ChromaDB |
+| **ML** | PyTorch, TensorFlow, scikit-learn |
+| **MLOps & Cloud** | Docker, AWS, MLflow, DVC, Git, Prometheus, Grafana, Airflow, Streamlit |
 
-## Experience
+## Background
 
-**Machine Learning Intern · Elevvo Pathways** (Oct – Nov 2025)
-- Built and optimized ML models for commercial deployment
-- Improved ML pipeline efficiency by 30% through refactoring
-
-**Intern · Skilled Score** (Aug – Sep 2025)
-- Built predictive models reaching 85%+ accuracy on customer data
-- Sentiment analysis on Amazon product reviews (Naive Bayes + LSTM)
-
-## Education & Certifications
-
-- **BS Computer Science** (Machine Learning specialization), GC University Lahore, 2026
-- DataCamp: End-to-End Machine Learning, Deep Learning
-- Hugging Face: AI Agents Fundamentals, Fine-tuning LLMs
+- **BS Computer Science** (Machine Learning), GC University Lahore, 2026
+- **Former Kaggle Datasets Grandmaster**
+- **ML internships:** Elevvo Pathways and Skilled Score (2025)
+- **Certifications:** DataCamp (End-to-End ML, Deep Learning), Hugging Face (AI Agents, Fine-tuning LLMs)
 
 ---
 
 <div align="center">
 
-*Open to Full Stack AI Engineer roles (remote) and collaborations.*
+**Open to Full Stack AI Engineer roles (remote) and collaborations.**
 
 </div>
